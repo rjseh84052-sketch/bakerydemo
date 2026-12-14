@@ -1,0 +1,129 @@
+# 원본 DB 요약 (읽기 전용으로 추출, bakerydemodb sha256 3580eb02fd625f1372163abcdc56c02704b6d5d055471b3e18adc261d0556f24)
+
+## 행이 있는 표별 행 수
+auth_group	2
+auth_group_permissions	14
+auth_permission	252
+auth_user	1
+base_footertext	1
+base_formfield	5
+base_formpage	1
+base_gallerypage	1
+base_homepage	1
+base_people	4
+base_standardpage	1
+blog_blogindexpage	1
+blog_blogpage	6
+blog_blogpagetag	12
+blog_blogpeoplerelationship	8
+breads_breadingredient	5
+breads_breadpage	11
+breads_breadsindexpage	1
+breads_breadtype	18
+breads_country	25
+django_content_type	64
+django_migrations	185
+locations_locationoperatinghours	42
+locations_locationpage	6
+locations_locationsindexpage	1
+taggit_tag	13
+wagtailcore_collection	4
+wagtailcore_groupapprovaltask	1
+wagtailcore_groupapprovaltask_groups	1
+wagtailcore_groupcollectionpermission	12
+wagtailcore_grouppagepermission	7
+wagtailcore_locale	1
+wagtailcore_page	31
+wagtailcore_pagelogentry	1
+wagtailcore_site	1
+wagtailcore_task	1
+wagtailcore_workflow	1
+wagtailcore_workflowpage	1
+wagtailcore_workflowtask	1
+wagtailforms_formsubmission	1
+wagtailimages_image	37
+wagtailimages_rendition	53
+wagtailsearch_indexentry	72
+wagtailsearch_query	3
+wagtailsearch_querydailyhits	3
+
+## 페이지 (id, url_path, title, live, show_in_menus, content_type_id)
+(1, '/', 'Root', 1, 0, 1)
+(60, '/home/', 'Welcome to the Wagtail Bakery!', 1, 0, 10)
+(3, '/home/breads/', 'Breads', 1, 1, 19)
+(34, '/home/breads/anadama-bread/', 'Anadama', 1, 0, 18)
+(35, '/home/breads/anpan/', 'Anpan', 1, 0, 18)
+(36, '/home/breads/appam-hoppers/', 'Appam', 1, 0, 18)
+(37, '/home/breads/arepa/', 'Arepa', 1, 0, 18)
+(39, '/home/breads/bagel/', 'Bagel', 1, 0, 18)
+(40, '/home/breads/baguette-french-stick-french-bread/', 'Baguette', 1, 0, 18)
+(42, '/home/breads/bammy/', 'Bammy', 1, 0, 18)
+(49, '/home/breads/bazin/', 'Bazin', 1, 0, 18)
+(53, '/home/breads/bhakri/', 'Bhakri', 1, 0, 18)
+(57, '/home/breads/black-bread/', 'Black bread', 1, 0, 18)
+(59, '/home/breads/bolani/', 'Bolani', 1, 0, 18)
+(63, '/home/locations/', 'Locations', 1, 1, 24)
+(64, '/home/locations/new-york/', 'Hof', 1, 0, 23)
+(65, '/home/locations/reykjavik/', 'Reykjavik', 1, 0, 23)
+(66, '/home/locations/london/', 'Vik', 1, 0, 23)
+(67, '/home/locations/wellington/', 'Selfoss', 1, 0, 23)
+(78, '/home/locations/hofn/', 'Höfn', 1, 0, 23)
+(79, '/home/locations/akranes/', 'Akranes', 1, 0, 23)
+(61, '/home/blog/', 'Blog', 1, 1, 13)
+(62, '/home/blog/wild-yeast/', 'Tracking Wild Yeast', 1, 0, 14)
+(68, '/home/blog/bread-circuses/', 'Bread and Circuses', 1, 0, 14)
+(72, '/home/blog/icelandic-baking/', 'The Great Icelandic Baking Show', 1, 0, 14)
+(73, '/home/blog/joy-baking-soda/', 'The Joy of (Baking) Soda', 1, 0, 14)
+(74, '/home/blog/sliced-bread/', 'The Greatest Thing Since Sliced Bread', 1, 0, 14)
+(77, '/home/blog/desserts-benefits/', 'Desserts with Benefits', 1, 0, 14)
+(70, '/home/gallery/', 'Gallery', 1, 1, 9)
+(69, '/home/contact-us/', 'Contact Us', 1, 1, 8)
+(76, '/home/about/', 'About', 1, 1, 12)
+
+## 이미지 (id, title, file, width, height, file_hash)
+(8, 'Roberta Johnson', 'original_images/roberta_johnson.jpeg', 300, 282, '')
+(9, 'Breads 1', 'original_images/breads1.jpg', 1080, 831, '')
+(10, 'Breads 2', 'original_images/breads2.jpg', 1080, 1151, '')
+(11, 'Breads 3', 'original_images/breads3.jpg', 1080, 1080, '')
+(12, 'Breads 4', 'original_images/breads4.jpg', 1080, 1240, '')
+(14, 'Breads 5', 'original_images/bread5.jpg', 800, 600, '')
+(15, 'Breads 6', 'original_images/bread6.jpg', 1008, 756, '')
+(21, 'Yeast', 'original_images/yeast.jpg', 1024, 682, '')
+(22, 'Bedouins', 'original_images/Bedouins_making_bread.jpg', 1000, 669, '')
+(23, 'Ølandshvedebrød', 'original_images/Olandshvedebrod_6082070226.jpg', 1000, 664, '')
+(24, 'Soda Bread', 'original_images/soda_bread.jpg', 733, 481, '')
+(25, 'Sandwich Bread', 'original_images/sliced.jpg', 1024, 677, '')
+(26, 'Anadama_bread', 'original_images/Anadama_bread_1.jpg', 1200, 800, '')
+(28, 'Appam', 'original_images/Appam_served_with_Coconut_Milk_in_Tamil_Nadu.JPG', 1200, 541, '')
+(29, 'Arepa', 'original_images/Arepa_asada.JPG', 1200, 900, '')
+(30, 'Bagel', 'original_images/Bagel.jpg', 1200, 1038, '')
+(31, 'Baguette', 'original_images/Baguette_de_pain_WikiCheese_Lausanne.jpg', 1200, 583, '')
+(32, 'Bammies', 'original_images/Bammies.jpg', 1200, 1078, '')
+(33, 'Bazin', 'original_images/Bazin.jpg', 1200, 900, '')
+(34, 'Bunanpankatori', 'original_images/Bean-jam-bunanpankatori-cityjapan.JPG', 800, 640, '')
+(35, 'Belgian Waffle', 'original_images/Belgische_waffeln.jpg', 1200, 910, '')
+(36, 'Afghan Bolani', 'original_images/Bolani_Afghan_bread_01.jpg', 1280, 960, '')
+(37, 'Misc Breads', 'original_images/Breads_1.jpg', 1200, 796, '')
+(39, 'Rye Bread', 'original_images/Sourdough_rye_with_walnuts.jpg', 1200, 773, '')
+(40, 'Bhakri', 'original_images/Bhakri_1.jpg', 1200, 900, '')
+(41, 'Sprint Crew', 'original_images/sprint_crew.jpg', 1000, 750, '')
+(42, 'Baking Soda', 'original_images/bakingsoda.jpg', 1024, 678, '')
+(43, 'Boston Cream Pie', 'original_images/bostoncream.jpg', 1024, 683, '')
+(44, 'Image by Ævar Guðmundsson', 'original_images/aevar-gudmundsson-selfoss.jpg', 1400, 932, '')
+(45, 'Image by Sverrir Thorolfsson', 'original_images/reykjavik-sverrir-thorolfsson.jpg', 992, 971, '')
+(46, 'Glacier descending near Hof', 'original_images/hof-cornell-university-filter.jpg', 1200, 948, '')
+(47, 'Old buildings above Vik', 'original_images/vik.jpg', 1400, 981, '')
+(48, 'Höfn from above', 'original_images/Hofn.jpg', 1200, 800, '')
+(49, 'Akranes', 'original_images/Akranes.jpg', 1200, 800, '')
+(51, 'Muddy Waters', 'original_images/muddy_waters_hUPkmSW.jpg', 611, 672, '')
+(52, 'Olivia Ava', 'original_images/olivia_ava.jpeg', 300, 294, '')
+(53, "Lightnin' Hopkins", 'original_images/lightnin_hopkins.jpg', 150, 162, '')
+
+## media/original_images 파일 39개, 이름+내용 통합 해시 33f90d3f01ab615adf6e2d1443f881478bf05459174464ab4d101d016a81a3a3
+
+## 본문 컬럼 해시
+blog_blogpage	983613b7fb73a6a8
+breads_breadpage	4bbca5da3d283e3c
+base_homepage	538b425fc5e76f59
+base_standardpage	c02b775cf81ee528
+base_gallerypage	3494b612f548eae1
